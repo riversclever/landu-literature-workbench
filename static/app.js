@@ -3006,6 +3006,18 @@
       "</section>" +
 
       '<section class="setting-card">' +
+      '<div class="setting-head"><div><h2>AI 依据规则</h2><p>默认生效，不需要每次填写；核心规则不可关闭。</p></div>' +
+      '<div class="head-state"><span class="badge ok">' + icon("check") + '严格依据原文</span></div></div>' +
+      '<ul class="rules-list">' +
+      "<li>只使用你提供的论文原文和已生成的精读卡，不引入论文之外的知识、文献或常识。</li>" +
+      "<li>关键事实要附原文原句和页码；页码必须真的包含这句话，不能确定就标“原文位置待核”。</li>" +
+      "<li>原文没有报告的数据、参数或结论，直接写“原文未报告”或“无法判断”，不猜。</li>" +
+      "<li>综合推断标〔推断〕，不会伪装成作者的结论；研究启示不添加新事实。</li>" +
+      "</ul>" +
+      '<p class="setting-footnote" style="margin-top:12px">生成后仍建议用“核验引用”抽查关键数字和页码；自动核验只是辅助，最终以原文为准。</p>' +
+      "</section>" +
+
+      '<section class="setting-card">' +
       '<div class="setting-head"><div><h2>Zotero</h2><p>从本机 Zotero 直接读取题录和 PDF，免去重复上传。需要 Zotero 7 桌面端保持运行。</p></div>' +
       '<div class="head-state"><button type="button" class="btn btn-sm" id="test-zotero">测试 Zotero</button></div></div>' +
       '<div class="field-grid">' +
@@ -3076,7 +3088,7 @@
       '<div class="form-actions"><button type="button" class="btn btn-sm" id="open-demo">' + icon("sparkles") + "查看内置示例</button>" +
       '<span class="setting-footnote">虚构演示例文，不消耗模型额度，可随时删除</span></div>' +
       '<div class="privacy-note">' + icon("check") + "<span>不上传云端、不做账号同步；删除文献会先移入回收站，彻底删除后才移除本地 PDF 与笔记。</span></div>" +
-      '<p class="setting-footnote" style="margin-top:16px">澜读 · 文献工作台 1.0.2 · 本地优先的文献精读空间</p>' +
+      '<p class="setting-footnote" style="margin-top:16px">澜读 · 文献工作台 1.0.3 · 本地优先的文献精读空间</p>' +
       "</section>" +
 
       "</div></div>";
